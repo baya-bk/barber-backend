@@ -1,0 +1,35 @@
+# --- IDEs and OS Specifics ---
+.vscode/
+.idea/
+.DS_Store
+*.swp
+
+# --- Go Specifics ---
+# Compiled binaries
+/bin/
+barber-backend
+api-server
+
+# Test coverage files
+*.out
+*.test
+
+# Go build cache
+/vendor/
+
+# --- Environment and Secrets (CRITICAL) ---
+.env
+.env.local
+*.pem
+*.key
+
+# --- Database & Migrations ---
+# If you use SQLite for local testing
+*.db
+*.db-journal
+
+# Atlas migration plan temp files
+migrations/.atlas
+
+# --- Docker ---
+.docker/
